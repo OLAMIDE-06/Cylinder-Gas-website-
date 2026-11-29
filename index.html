@@ -1,173 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>my website</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-     <!--Navigation bar-->
-     <div class="navbar">
-        <h2 class="logo">GaaS</h2>
+  <!--Navigation bar-->
+  <header class="navbar" id="navbar">
+    <h2 class="logo">GaaS</h2>
 
-        <div class="nav-links">
-            <a href="#">why us</a>
-            <a href="#">Products</a>
-            <a href="#">Services</a>
-        </div>
-        
-        <div id="nav-buttons">
-            <a href="#" class="contact-btn" id="nav-btn">Contact</a>
-            <a href="#" class="nav-waitlist" id="nav-btn">Join the waitlist</a>
-        </div>
-     </div>
+    <!-- Menu icon: visible on mobile & tablet only -->
+    <button class="menu-toggle" id="menu-toggle" type="button"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
 
-     <!--HERO SECTION-->
-     <div class="hero">
-        <h1>Upgrade your cylinder
-    <span>Gas</span></h1>
+    <div class="nav-menu" id="nav-menu">
+      <div class="nav-links">
+        <a href="#">why us</a>
+        <a href="#">Products</a>
+        <a href="#">Services</a>
+      </div>
 
-          <p>
-            smartGas empowers you with affordable and clean cooking solutions,to help you enjoy your cooking experience.
-            we bring the gas right to your home,making it convenient and reliable.
-          </p>
-
-          <div class="hero-buttons">
-            <button id="btn-1">Join the waitlist</button>
-            <button id="btn-2">see how it works</button>
-          </div>
-     </div>
-
-       <!--Six service steps-->
-       <section class="steps">
-
-       <div class="stepz">
-           <div class="step-image">
-            <img src="/images/Group 47208.png" alt="img1" />
-           </div>
-               <p>1. Install and <br>Safety check</p>
-       </div>
-
-         <div class="step">
-           <div class="step">
-            <img src="/images/img4.svg" alt="img4" />
-         </div>
-               <p>2. Pay for Gas as<br> Needed</p>
+      <div id="nav-buttons">
+        <a href="#" class="contact-btn nav-btn">Contact</a>
+        <a href="#" class="nav-waitlist nav-btn">Join the waitlist</a>
+      </div>
     </div>
-          
-         <div class="step">
-           <div class="step-image">
-                        <img src="/images/img2.svg" alt="img4" />
-                         
-          </div>
-               <p>3. Cook with comfort<br>and Convenience</p>
-       </div>
+  </header>
 
-       <div class="step">
-          <div class="step-image">
-                 <img src="/images/img8.svg" alt="img4" />
+  <!--HERO SECTION-->
+  <div class="hero">
+    <h1>Upgrade your cylinder <span>Gas</span></h1>
 
-                </div>
-               <p>4. Low <br>Fuel Signs</p>
-       </div>
+    <p>
+      smartGas empowers you with affordable and clean cooking solutions, to help you enjoy your cooking experience.
+      we bring the gas right to your home, making it convenient and reliable.
+    </p>
 
-       <div class="step">
-          <div class="step-image"> 
-            <img src="/images/img6.svg" alt="img6" />
+    <div class="hero-buttons">
+      <button id="btn-1">Join the waitlist</button>
+      <button id="btn-2">see how it works</button>
+    </div>
+  </div>
 
-          </div>
-               <p>5. Scheduled <br> delivery</p>
+  <!--Six service steps-->
+  <section class="steps">
+    <div class="stepz">
+      <div class="step-image"><img src="/images/Group 47208.png" alt="Install and safety check" /></div>
+      <p>1. Install and <br>Safety check</p>
+    </div>
+
+    <div class="stepz">
+      <div class="step-image"><img src="/images/img4.svg" alt="Pay for gas as needed" /></div>
+      <p>2. Pay for Gas as<br> Needed</p>
+    </div>
+
+    <div class="stepz">
+      <div class="step-image"><img src="/images/img2.svg" alt="Cook with comfort and convenience" /></div>
+      <p>3. Cook with comfort<br>and Convenience</p>
+    </div>
+
+    <div class="stepz">
+      <div class="step-image"><img src="/images/img8.svg" alt="Low fuel signs" /></div>
+      <p>4. Low <br>Fuel Signs</p>
+    </div>
+
+    <div class="stepz">
+      <div class="step-image"><img src="/images/img6.svg" alt="Scheduled delivery" /></div>
+      <p>5. Scheduled <br> delivery</p>
+    </div>
+
+    <div class="stepz">
+      <div class="step-image"><img src="/images/img7.svg" alt="Home gas delivery" /></div>
+      <p>6. Home <br>Gas delivery</p>
+    </div>
+  </section>
+
+  <!--INFORMATION SECTION-->
+  <section class="cta-section">
+    <div class="cta-box">
+      <p>
+        say goodbye to worries
+        Smartgas here to provide a cleaner, healthier, more sustainable cooking fuel for you and your loved ones.
+      </p>
+
+      <div class="cta-buttons">
+        <button class="get-started" type="button">Get Started</button>
+        <button class="see-works" type="button">see how it works</button>
+      </div>
+    </div>
+  </section>
+
+  <!--FOOTER SECTION-->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!--ABOUT-->
+      <div class="footer-about">
+        <h2>Gaas Products</h2>
+        <p>
+          SmartGas powered by terraone empowers you with affordable and clean cooking solutions, to help you enjoy your cooking experience. We bring the gas right to your home, making it convenient and reliable.
+        </p>
+      </div>
+
+      <!--PRODUCT-->
+      <div class="footer-column">
+        <h3>Product</h3>
+        <a href="#">Login</a>
+        <a href="#">Signup</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <!--USEFUL LINKS-->
+      <div class="footer-column">
+        <h3>Useful links</h3>
+        <a href="#">why smartgas</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Polices</a>
+      </div>
+
+      <!--NEWSLETTER-->
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <div class="newsletter-form">
+          <input type="email" placeholder="hello@smartgas.com">
+          <button>Subscribe</button>
         </div>
+        <p>Connect with us</p>
+        <div class="social-links">
+          <a href="#">f</a>
+          <a href="#">&amp;</a>
+          <a href="#">in</a>
+          <a href="#">@</a>
+        </div>
+      </div>
+    </div>
 
-        <div class="step">
-          <div class="step-image">
-             <img src="/images/img7.svg" alt="img7" />
-          </div>
-             <p>6. Home <br>Gas delivery</p>
+    <!--COPYRIGHT-->
+    <div class="copyright">
+      <p>Powered by TerraOne</p>
+      <p>@ 2025 smartGas. All rights reserved</p>
+    </div>
+  </footer>
 
-             </section>
+  <script>
+    (function () {
+      var navbar = document.getElementById('navbar');
+      var toggle = document.getElementById('menu-toggle');
+      var menu = document.getElementById('nav-menu');
 
-            <!--INFORMATION SECTION-->
-            <section class="cta-section">
+      function setOpen(open) {
+        navbar.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
 
-              <div class="cta-box">
+      toggle.addEventListener('click', function () {
+        setOpen(!navbar.classList.contains('open'));
+      });
 
-              <p>
-                say goodbye to worries 
-      Smartgas here to provide a cleaner,healthier,more sustainable cooking fuel for you and your loved ones.
-              </p>
+      // close after choosing a link
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) setOpen(false);
+      });
 
-              <div class="cta-buttons">
-                 <button class="get-started" type="button">Get Started</button>
-                 <button class="see-works" type="button">see how it works</button>
-              </div>  
-              </div>
-            </section>
+      // close on Escape or when clicking outside
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+      document.addEventListener('click', function (e) { if (!navbar.contains(e.target)) setOpen(false); });
 
-            <!--FOOTER SECTION-->
-            <footer class="footer">
-
-              <div class="footer-container">
-
-                <!--ABOUT-->
-                <div class="footer-about">
-                   
-                  <h2>Gaas Products</h2>
-
-                  <p>
-                    SmartGas powered by terraone empowers you with affordable and clean cooking solutions, to help you enjoy your cooking experience. We bring the gas right to your home, making it convenient and reliable.
-                  </p>
-                </div>
-
-                <!--PRODUCT-->
-                <div class="footer-column">
-
-                  <h3>Product</h3>
-
-                  <a href="#">Login</a>
-                  <a href="#">Signup</a>
-                  <a href="#">Contact Us</a>
-                </div>
-
-                <!--USEFUL LINKS-->
-                <div class="footer-column">
-
-                  <h3>Useful links</h3>
-                  <a href="#">why smartgas</a>
-
-                  <a href="#">About Us</a>
-                  <a href="#">Services</a>
-                  <a href="#">Polices</a>
-                </div>
-
-                <!--NEWLETTER-->
-                <div class="newsletter">
-
-                  <h3>newsletter</h3>
-
-                  <div class="newsletter-form"></div>
-                  <input type="email" placeholder="hello@smartgas.com">
-                            <button>Subscribe</button>
-                </div>
-
-                    <p>Connect with us</p>
-
-                    <div class="social-links">
-                       <a href="#">f</a>
-                       <a href="#">&</a>
-                       <a href="#">in</a>
-                       <a href="#">@</a>
-                    </div>
-                    </div>
-              </div>
-              <!--COPYRIGHT-->
-              <div class="copyright">
-
-                 <p>Powered by TerraOne</p>
-                 <p>@ 2025 smartGas. All rights reserved</p>
-              </div>
-              </div>
-            </footer>
-
-      </body>
+      // reset when growing to desktop
+      window.matchMedia('(min-width: 1024px)').addEventListener('change', function (e) {
+        if (e.matches) setOpen(false);
+      });
+    })();
+  </script>
+</body>
 </html>
